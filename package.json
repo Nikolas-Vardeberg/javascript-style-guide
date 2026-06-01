@@ -1,5 +1,5 @@
 {
-  "name": "@nikolas/eslint-config",
+  "name": "@nikolas-vardeberg/eslint-config",
   "version": "1.0.0",
   "description": "Nikolas's ESLint shareable config",
   "main": "index.js",
